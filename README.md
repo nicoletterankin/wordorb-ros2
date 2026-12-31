@@ -39,7 +39,7 @@ colcon build --packages-select wordorb_ros2
 source install/setup.bash
 ```
 
-### 4. Get a free API key
+### 4. Get an API key
 
 ```bash
 curl -s -X POST https://wordorb.ai/api/signup \
